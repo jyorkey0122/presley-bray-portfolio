@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Presley Bray — dancer, performer, and choreographer.">
+  <title>Presley Bray | Dancer & Performer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- =====================================================
+       SECTION 01 — SITE HEADER / NAVIGATION
+       The links scroll to sections on this same page.
+       ===================================================== -->
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Presley Bray home">PB<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         SECTION 02 — HOME / HERO
+         Replace the hero image file in assets when ready.
+         Recommended: a wide, high-resolution performance photo.
+         ===================================================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Presley Bray performance photograph"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">DANCE · PERFORMANCE · MOVEMENT</p>
+        <h1 id="hero-title">Presley<br>Bray<span>.</span></h1>
+        <p class="hero-subtitle">DANCER&nbsp; · &nbsp;PERFORMER&nbsp; · &nbsp;CHOREOGRAPHER</p>
+        <a class="outline-button" href="#portfolio">Explore Portfolio <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-index">01 <span></span> 04</div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 03 — ABOUT PREVIEW
+         This is the shorter introduction shown after the hero.
+         The longer biography belongs in the full About section below.
+         ===================================================== -->
+    <section class="about-preview" aria-label="About Presley preview">
+      <div class="preview-copy">
+        <p class="section-kicker">A LITTLE INTRODUCTION</p>
+        <h2>Movement with<br><em>meaning.</em></h2>
+        <p class="body-copy">Presley Bray is a dancer, performer, and choreographer whose work explores expression, connection, and storytelling through movement.</p>
+        <a class="text-link" href="#about">Get to know Presley <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="preview-photo photo-placeholder" role="img" aria-label="About Presley photograph">
+        <span>ABOUT PHOTO</span>
+      </div>
+      <div class="preview-accent"></div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 04 — FULL ABOUT ME
+         Replace the sample paragraph with Presley's biography.
+         Keep it personal and specific: training, experience,
+         artistic interests, and what she enjoys about dance.
+         ===================================================== -->
+    <section class="about-section section-shell" id="about">
+      <div class="section-heading">
+        <p class="section-kicker">BEHIND THE MOVEMENT</p>
+        <h2>About <em>Me</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo photo-placeholder" role="img" aria-label="Presley Bray portrait or rehearsal photograph">
+          <span>PORTRAIT / REHEARSAL PHOTO</span>
+        </div>
+        <div class="about-text">
+          <p class="drop-cap">I believe dance is a way to communicate what words cannot. Through performance and choreography, I am continually exploring new ways to tell stories, create connections, and express ideas through movement.</p>
+          <p>My experiences at Oakland University have given me opportunities to grow as both a performer and a choreographer. I value collaboration, curiosity, and the process of developing each piece from its first idea to the stage.</p>
+          <p class="about-signature">Presley Bray</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 05 — PORTFOLIO / PERFORMANCE TIMELINE
+         Add new entries ABOVE older entries so newest stays first.
+         Each entry is independent: copy the complete template below.
+         For each photo, place the image in /assets and use its filename.
+         ===================================================== -->
+    <section class="portfolio-section" id="portfolio">
+      <div class="section-shell">
+        <div class="section-heading portfolio-heading">
+          <p class="section-kicker">SELECTED WORK & EXPERIENCE</p>
+          <h2>Performance <em>Portfolio</em></h2>
+          <p class="section-intro">A selection of performances, collaborations, and choreographic work.</p>
+        </div>
+
+        <!-- =================================================
+             PORTFOLIO ENTRY TEMPLATE — COPY THIS WHOLE BLOCK
+             Replace the bracketed text and image filename.
+             Add each new entry ABOVE the existing entries.
+             The thumbnail is intentionally not linked yet.
+             =================================================
+
+        <article class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-details">
+              <h3>[insert dance name here]</h3>
+              <p class="timeline-location">[insert institution here]</p>
+              <p class="timeline-role">[insert role here]</p>
+              <span class="timeline-date">[insert dates here]</span>
+            </div>
+            <button type="button" class="timeline-photo photo-placeholder" aria-label="[insert dance name here] photo thumbnail">
+              <span>[insert photo reference name here]</span>
+            </button>
+          </div>
+        </article>
+
+             =============== END PORTFOLIO ENTRY TEMPLATE =============== -->
+
+        <div class="timeline">
+          <!-- PORTFOLIO ENTRY 01 — ODT SHOWING -->
+          <article class="timeline-item">
+            <div class="timeline-content">
+              <div class="timeline-details">
+                <h3>ODT Showing</h3>
+                <p class="timeline-location">Oakland University</p>
+                <p class="timeline-role">Performer</p>
+                <span class="timeline-date">2026</span>
+              </div>
+              <button type="button" class="timeline-photo photo-placeholder" aria-label="ODT Showing photo thumbnail">
+                <span>ODT SHOWING PHOTO</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- PORTFOLIO ENTRY 02 — ARTS AT NOON -->
+          <article class="timeline-item">
+            <div class="timeline-content">
+              <div class="timeline-details">
+                <h3>Arts at Noon</h3>
+                <p class="timeline-location">Oakland University</p>
+                <p class="timeline-role">Choreographer and Performer</p>
+                <span class="timeline-date">2026</span>
+              </div>
+              <button type="button" class="timeline-photo photo-placeholder" aria-label="Arts at Noon photo thumbnail">
+                <span>ARTS AT NOON PHOTO</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 06 — CONTACT
+         Current version uses a direct email link because a working
+         form requires a form service or backend. Replace the email.
+         ===================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <p class="section-kicker">LET'S CONNECT</p>
+        <h2>Start a <em>conversation.</em></h2>
+        <p>For performance opportunities, collaborations, or general inquiries, please get in touch.</p>
+        <!-- Replace the address in BOTH href and visible text. -->
+        <a class="contact-button" href="mailto:presley@example.com">Email Presley <span aria-hidden="true">↗</span></a>
+        <p class="contact-email">presley@example.com</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       SECTION 07 — FOOTER
+       ===================================================== -->
+  <footer class="site-footer">
+    <a class="footer-mark" href="#home">PB<span>.</span></a>
+    <p>© <span id="year"></span> Presley Bray. All rights reserved.</p>
+    <a href="#home" class="back-to-top">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
