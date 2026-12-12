@@ -36,7 +36,7 @@ button { font: inherit; }
 
 /* SECTION 02 — HERO */
 .hero { min-height: min(720px, calc(100vh - 82px)); position: relative; display: flex; align-items: center; overflow: hidden; background: radial-gradient(ellipse at 72% 42%, #6d2937 0, #35151e 36%, #160d10 78%); color: var(--white); }
-.hero-image { position: absolute; inset: 0 0 0 34%; background: linear-gradient(90deg, #1b0e12 0%, rgba(27,14,18,.15) 42%, rgba(27,14,18,.05) 100%), url('assets/presley-hero.jpg') center 35% / cover no-repeat; opacity: .9; }
+.hero-image { position: absolute; inset: 0 0 0 34%; background: linear-gradient(90deg, #1b0e12 0%, rgba(27,14,18,.15) 42%, rgba(27,14,18,.05) 100%), url('') center 35% / cover no-repeat; opacity: .9; }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,9,12,.97) 0%, rgba(30,12,17,.83) 37%, rgba(35,12,18,.18) 76%, rgba(20,9,12,.1) 100%), linear-gradient(0deg, rgba(20,9,12,.25), transparent 35%); }
 .hero-copy { position: relative; z-index: 1; width: min(760px, 75%); margin-left: clamp(28px, 7vw, 112px); padding: 95px 0 110px; }
 .eyebrow, .section-kicker { margin: 0 0 18px; color: #c99ba0; font-size: 10px; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; }
